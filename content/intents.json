@@ -1,0 +1,186 @@
+{
+  "en": [
+    {
+      "id": "who-are-you",
+      "patterns": [
+        "who are you",
+        "tell me about yourself",
+        "introduce yourself",
+        "what do you do",
+        "who is michel"
+      ],
+      "answer": "I'm Michel, a software engineer focused on scalable full-stack solutions. My experience spans modern stacks such as Spring, Node.js, and TypeScript, plus enterprise banking systems built with COBOL on IBM i / AS400."
+    },
+    {
+      "id": "ai-agents",
+      "patterns": [
+        "what ai agents",
+        "what ai agents have you built",
+        "what ai agents have you built?",
+        "ai workflows",
+        "ai-first",
+        "tell me about ai",
+        "what have you built with ai"
+      ],
+      "answer": "My profile highlights Claude Code and Spec-Driven Development as part of my development workflow. My professional experience is centered on full-stack engineering, enterprise banking systems, and software quality; the provided profile does not include a separate public list of standalone AI agents."
+    },
+    {
+      "id": "experience",
+      "patterns": [
+        "your experience",
+        "tell me about your last role",
+        "work history",
+        "where have you worked",
+        "your jobs",
+        "tell me about your work"
+      ],
+      "answer": "My current role is Full Stack Engineer Semi Senior at Aybar Corp, which I started in July 2026. Before that I worked at Unibanca on COBOL and IBM i / AS400 banking systems, and at Softtek as a software engineer and automated QA engineer for the BBVA client."
+    },
+    {
+      "id": "projects",
+      "patterns": [
+        "your projects",
+        "what have you built",
+        "show me projects",
+        "side projects"
+      ],
+      "answer": "This portfolio is a current personal project built with Next.js, TypeScript, React, GSAP, and a self-hosted Ollama fallback. The professional profile I provided does not include a separate public project list, so I won't invent additional projects."
+    },
+    {
+      "id": "skills",
+      "patterns": [
+        "your skills",
+        "your stack",
+        "what's your tech stack",
+        "what's your tech stack?",
+        "what do you know",
+        "technologies",
+        "tech stack"
+      ],
+      "answer": "My skills include Java, TypeScript, JavaScript, Python, COBOL, Spring, Spring Boot, Node.js, Laravel, FastAPI, Angular, microservices, REST APIs, and Claude Code. I also work with IBM i / AS400, DB2, Oracle, SQL Server, Git, Bitbucket, JMeter, Postman, WordPress, Elementor, and WooCommerce."
+    },
+    {
+      "id": "contact",
+      "patterns": [
+        "how do i contact you",
+        "your email",
+        "reach you",
+        "linkedin",
+        "github"
+      ],
+      "answer": "You can reach me at michelpoma457@gmail.com or through LinkedIn at linkedin.com/in/michelpoma."
+    },
+    {
+      "id": "location",
+      "patterns": [
+        "where are you",
+        "your location",
+        "where do you live"
+      ],
+      "answer": "I'm based in Lima, Peru. My recent roles have been located in Surco and Miraflores."
+    },
+    {
+      "id": "languages",
+      "patterns": [
+        "what languages do you speak",
+        "do you speak spanish",
+        "english spanish"
+      ],
+      "answer": "Spanish is my native or bilingual language, and I have full professional proficiency in English."
+    }
+  ],
+  "es": [
+    {
+      "id": "quien-eres",
+      "patterns": [
+        "quien eres",
+        "habla de ti",
+        "que haces",
+        "quien es michel"
+      ],
+      "answer": "Soy Michel, ingeniero de software enfocado en soluciones full-stack escalables. Mi experiencia abarca stacks modernos como Spring, Node.js y TypeScript, además de sistemas bancarios empresariales construidos con COBOL sobre IBM i / AS400."
+    },
+    {
+      "id": "agentes-ia",
+      "patterns": [
+        "agentes de ia",
+        "que agentes de ia has construido",
+        "¿qué agentes de ia has construido?",
+        "flujos de ia",
+        "ai-first",
+        "habla de ia",
+        "que has construido con ia"
+      ],
+      "answer": "Mi perfil destaca Claude Code y Spec-Driven Development como parte de mi flujo de desarrollo. Mi experiencia profesional se centra en ingeniería full-stack, sistemas bancarios empresariales y calidad de software; el perfil proporcionado no incluye una lista pública separada de agentes de IA independientes."
+    },
+    {
+      "id": "experiencia",
+      "patterns": [
+        "tu experiencia",
+        "cuentame sobre tu ultimo trabajo",
+        "cuéntame sobre tu último trabajo",
+        "¿cuéntame sobre tu último trabajo?",
+        "historial laboral",
+        "donde has trabajado",
+        "tus trabajos",
+        "cuenta tu trabajo"
+      ],
+      "answer": "Actualmente soy Ingeniero Full Stack Semi Senior en Aybar Corp, donde empecé en julio de 2026. Antes trabajé en Unibanca con sistemas bancarios COBOL e IBM i / AS400, y en Softtek como ingeniero de software y QA automatizado para el cliente BBVA."
+    },
+    {
+      "id": "proyectos",
+      "patterns": [
+        "tus proyectos",
+        "que has construido",
+        "muestra proyectos",
+        "proyectos personales"
+      ],
+      "answer": "Este portfolio es un proyecto personal actual construido con Next.js, TypeScript, React, GSAP y un fallback autoalojado con Ollama. El perfil profesional que proporcioné no incluye una lista pública separada de proyectos, así que no inventaré proyectos adicionales."
+    },
+    {
+      "id": "habilidades",
+      "patterns": [
+        "tus habilidades",
+        "tu stack",
+        "cual es tu stack",
+        "cuál es tu stack",
+        "¿cuál es tu stack?",
+        "que sabes",
+        "tecnologias",
+        "stack tecnologico"
+      ],
+      "answer": "Mis habilidades incluyen Java, TypeScript, JavaScript, Python, COBOL, Spring, Spring Boot, Node.js, Laravel, FastAPI, Angular, microservicios, APIs REST y Claude Code. También trabajo con IBM i / AS400, DB2, Oracle, SQL Server, Git, Bitbucket, JMeter, Postman, WordPress, Elementor y WooCommerce."
+    },
+    {
+      "id": "contacto",
+      "patterns": [
+        "como te contacto",
+        "cómo te contacto",
+        "¿cómo te contacto?",
+        "tu email",
+        "contactarte",
+        "linkedin",
+        "github"
+      ],
+      "answer": "Puedes contactarme en michelpoma457@gmail.com o a través de LinkedIn en linkedin.com/in/michelpoma."
+    },
+    {
+      "id": "ubicacion",
+      "patterns": [
+        "donde estas",
+        "tu ubicacion",
+        "donde vives"
+      ],
+      "answer": "Estoy en Lima, Perú. Mis roles recientes estuvieron ubicados en Surco y Miraflores."
+    },
+    {
+      "id": "idiomas",
+      "patterns": [
+        "que idiomas hablas",
+        "hablas ingles",
+        "ingles espanol"
+      ],
+      "answer": "El español es mi idioma nativo o bilingüe y tengo competencia profesional completa en inglés."
+    }
+  ]
+}

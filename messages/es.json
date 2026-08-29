@@ -1,0 +1,45 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "boot": [
+      "iniciando portfolio v1.0...",
+      "cargando perfil...",
+      "cargando experiencia...",
+      "cargando proyectos...",
+      "listo."
+    ],
+    "placeholder": "pregúntame lo que quieras",
+    "suggestedQuestions": [
+      "¿Qué agentes de IA has construido?",
+      "Cuéntame sobre tu último trabajo",
+      "¿Cuál es tu stack?",
+      "¿Cómo te contacto?"
+    ]
+  },
+  "sections": {
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "about": "Sobre mí",
+    "contact": "Contacto"
+  },
+  "chat": {
+    "title": "Pregúntame lo que quieras",
+    "fallback": "Tengo problemas para conectar con mi cerebro de IA ahora mismo. Pero aún puedo responder preguntas comunes al instante. Prueba: 'sobre mí', 'experiencia', 'proyectos', 'contacto'.",
+    "thinking": "pensando...",
+    "reset": "reiniciar conversación",
+    "askAboutProject": "Pregunta sobre este proyecto"
+  },
+  "common": {
+    "aiWorkflows": "Flujos de IA en este rol",
+    "languageSwitch": "Cambiar idioma",
+    "themeSwitch": "Cambiar tema",
+    "send": "Enviar"
+  }
+}

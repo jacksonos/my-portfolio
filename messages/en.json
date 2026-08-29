@@ -1,0 +1,45 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "boot": [
+      "booting portfolio v1.0...",
+      "loading profile...",
+      "loading experience...",
+      "loading projects...",
+      "ready."
+    ],
+    "placeholder": "ask me anything",
+    "suggestedQuestions": [
+      "What AI agents have you built?",
+      "Tell me about your last role",
+      "What's your tech stack?",
+      "How do I contact you?"
+    ]
+  },
+  "sections": {
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "chat": {
+    "title": "Ask me anything",
+    "fallback": "I'm having trouble connecting to my AI brain right now. But I can still answer common questions instantly. Try: 'about', 'experience', 'projects', 'contact'.",
+    "thinking": "thinking...",
+    "reset": "reset conversation",
+    "askAboutProject": "Ask about this project"
+  },
+  "common": {
+    "aiWorkflows": "AI workflows in this role",
+    "languageSwitch": "Switch language",
+    "themeSwitch": "Switch theme",
+    "send": "Send"
+  }
+}

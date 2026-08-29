@@ -1,0 +1,13 @@
+allowBuilds:
+  '@parcel/watcher': true
+  '@swc/core': true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+auto-install-peers: true
+strict-peer-dependencies: false
+prefer-frozen-lockfile: true
+public-hoist-pattern:
+  - '*types*'
+  - '*eslint*'
+  - next-intl
